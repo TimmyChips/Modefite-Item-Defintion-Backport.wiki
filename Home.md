@@ -26,4 +26,42 @@ Property `minecraft:custom_model_data`still operates as an integer pre-1.21.4. S
 
     > Unable to read 'custom_model_data' for type: 'minecraft:range_dispatch' since component is an integer in this version. Defaulting to use integer values.
 
-* You will get the best result using the Select version of the property as that behaves like you would expect, picking a specific version dependent on the `when` case.
+* You will get the best result using the Select version of the property as that behaves like you would expect, picking a specific version dependent on the `when` case. JSON example:
+<details>
+<summary>Click to Reveal</summary>
+<br>
+
+```json
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/yellow_dye"
+        },
+        "when": [
+          "1"
+        ]
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/gray_dye"
+        },
+        "when": [
+          "2"
+        ]
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/shears"
+    }
+  }
+}
+
+```
+</details>
