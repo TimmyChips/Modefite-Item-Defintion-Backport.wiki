@@ -1,0 +1,29 @@
+Welcome to the Relignite-Model-Defintion-Backport wiki!
+
+### Differences from 1.21.4:
+
+#### Root
+* Root items.json object:
+    * `oversized_in_gui` does nothing
+    * `swap_animation_scale` does nothing
+
+***
+
+#### Model
+`model` type:
+ * `tints` field doesn't do anything nor does `tint source type`
+
+***
+
+#### Custom Model Data property
+Property `minecraft:custom_model_data`still operates as an integer pre-1.21.4. Some changes include:
+* Condition version of the property will default to true if the custom_model_data component is present on an item, and you will get the warning message in the log file: 
+
+    > "Unable to read 'custom_model_data' for type: 'minecraft:condition' since component is an integer in this version. Defaulting to be true if component is present on item."
+
+
+* Range Dispatch version of the property will still use the integer value and convert it into a float _(i.e. a value of 3 will become 3.0)_. You will also get the warning message in the log file:
+
+    > Unable to read 'custom_model_data' for type: 'minecraft:range_dispatch' since component is an integer in this version. Defaulting to use integer values.
+
+* You will get the best result using the Select version of the property as that behaves like you would expect, picking a specific version dependent on the `when` case.
