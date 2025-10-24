@@ -89,5 +89,5 @@ Completely missing and not incorporated into the mod as of now. Will be ignored.
 ***
 
 #### New modded property types and changes:
-* Condition properties
-* Select properties
+* [Condition properties](https://github.com/TimmyChips/Relignite-Model-Defintion-Backport/wiki/Modded-Properties-and-Changes#condition-type)
+* [Select properties](https://github.com/TimmyChips/Relignite-Model-Defintion-Backport/wiki/Modded-Properties-and-Changes#select-type)
