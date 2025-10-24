@@ -74,6 +74,12 @@ All properties for this type are present apart from:
 
 ***
 
+
+#### bundle/selected_item
+Bundle doesn't function same way as it does in 1.21.4 and you can't select a specific item with the bundle in this version. Type is missing and not incorporated.
+
+***
+
 #### Special type
 Completely missing and not incorporated into the mod as of now. Will be ignored.
 
@@ -91,3 +97,11 @@ Completely missing and not incorporated into the mod as of now. Will be ignored.
 #### New modded property types and changes:
 * [Condition properties](https://github.com/TimmyChips/Relignite-Model-Defintion-Backport/wiki/Modded-Properties-and-Changes#condition-type)
 * [Select properties](https://github.com/TimmyChips/Relignite-Model-Defintion-Backport/wiki/Modded-Properties-and-Changes#select-type)
+
+***
+
+## Roadmap
+* Add model tints and special type. Add extra root definition fields.
+* Add `light_emission` field for blocks for emissive block textures.
+* Make `keybind_down` property sync with multiplayer.
+* Add more custom properties if need be in the future.
