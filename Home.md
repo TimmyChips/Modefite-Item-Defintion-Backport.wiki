@@ -1,6 +1,6 @@
 Welcome to the Relignite-Model-Defintion-Backport wiki!
 
-### Differences from 1.21.4:
+## Differences from 1.21.4:
 
 #### Root
 * Root items.json object:
@@ -65,3 +65,29 @@ Property `minecraft:custom_model_data`still operates as an integer pre-1.21.4. S
 
 ```
 </details>
+
+***
+
+#### Select type
+All properties for this type are present apart from:
+* `local_time`
+
+***
+
+#### Special type
+Completely missing and not incorporated into the mod as of now. Will be ignored.
+
+***
+
+## Custom Additions:
+
+#### `relignite_items_override` folder
+* New folder `relignite_items_override` under `assets/minecraft/` or `assets/<modname>/`.
+    * Any items definition JSON files put in here will **override** any matching items definition files that are in `assets/minecraft/items` or in `assets/<modname>/items`.
+    * Because vanilla Minecraft will make any items definition files render as missing textures when it sees an unknown property, place any items definition JSON files that use custom, modded properties in the `relignite_items_override` folder. If you do use your resource pack with Relignite uninstalled, your resource pack will still work correctly.
+
+***
+
+#### New modded property types and changes:
+* Condition properties
+* Select properties
